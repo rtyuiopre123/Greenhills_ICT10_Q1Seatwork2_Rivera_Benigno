@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seatwork 2</title>
+  <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+  <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html, body {
+      height: 100%;
+      overflow: hidden;
+      font-family: "Segoe UI", sans-serif;
+    }
+    body {
+      display: flex;
+      flex-direction: column;
+      background: linear-gradient(to top, #084c3b, #f7f1e1, #d4af37);
+      color: #222;
+    }
+    header {
+      flex: 0 0 auto;
+      text-align: center;
+      padding: 20px;
+      background: rgba(14, 94, 78, 0.9);
+      color: #d4af37;
+    }
+    .menu-container {
+      flex: 1 1 auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 10px;
+    }
+    .menu-card {
+      width: 85%;
+      max-width: 850px;
+      padding: 20px;
+      border-radius: 15px;
+      background: linear-gradient(to top, #084c3b, #f7f1e1, #d4af37);
+      border: 3px solid #d4af37;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+    }
+    .menu-card h3 {
+      text-align: center;
+      color: #084c3b;
+      margin-bottom: 15px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: transparent;
+      color: #222;
+    }
+    th, td {
+      padding: 10px;
+      border-bottom: 1px solid rgba(0,0,0,0.2);
+    }
+    th {
+      color: #084c3b;
+      background: rgba(255,255,255,0.3);
+    }
+    tr:hover {
+      background: rgba(212, 175, 55, 0.25);
+    }
+    footer {
+      flex: 0 0 auto;
+      text-align: center;
+      padding: 15px;
+      background: rgba(14, 94, 78, 0.9);
+      color: #d4af37;
+    }
+    button {
+      padding: 8px 15px;
+      border: none;
+      border-radius: 5px;
+      background: #d4af37;
+      color: #0e5e4e;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 id="restaurant_name"></h1>
+    <h5 id="owner"></h5>
+    <p id="year"></p>
+  </header>
+
+  <div class="menu-container">
+    <div class="menu-card">
+      <h3 id="menu_title"></h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Product Name</th>
+            <th>Price (₱)</th>
+          </tr>
+        </thead>
+        <tbody id="menu_body"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <footer>
+    <p id="hours"></p>
+    <button id="delivery"></button>
+  </footer>
+
+  <py-script src="main.py"></py-script>
+</body>
+</html>
